@@ -33,7 +33,7 @@ DELIVER='''<section class="band white">
       </div>
     </div>
   </section>'''
-names={'activation':'Activation terrain','evenementiel':'Événementiel','impression':'Impression et supports','scenographie':'Scénographie institutionnelle','audiovisuel':'Audiovisuel'}
+names={'branding':'Identité visuelle et branding','activation':'Activation terrain','evenementiel':'Événementiel clé en main','impression':'Impression et supports','scenographie':'Scénographie institutionnelle','audiovisuel':'Audiovisuel'}
 def nxt(cur):
     links=''.join(f'<a href="#{k}">{names[k]}</a>' for k in names if k!=cur)
     cards=f'<p>Nos autres métiers</p>{links}'
@@ -63,7 +63,9 @@ def film(k):
   </section>'''
 FAQS={
  'accueil':[
-  ('Qu’est-ce que Kafalis Group ?','Kafalis Group est une agence guinéenne de communication de proximité, basée à Conakry. Elle réunit l’activation terrain (marketing BTL), l’événementiel institutionnel, la scénographie institutionnelle et le branding événementiel, l’audiovisuel et l’impression de supports, avec un seul interlocuteur pour tout le projet.'),
+  ('Qu’est-ce que Kafalis Group ?','Kafalis Group est une agence de communication basée à Conakry. Identité visuelle et branding : création de logo, charte graphique et supports de communication. Activation de marques : nous faisons connaître vos produits sur le terrain, avec des animations en points de vente, des démonstrations et des dégustations, et une présence dans les marchés et les quartiers. Événementiel clé en main : pour vos lancements, inaugurations, salons et cérémonies, nous gérons tout, de la conception graphique et du branding à la scénographie, l’impression, la logistique (chapiteaux, pagodes, chaises, sonorisation, lumières, écrans LED), les hôtesses, le catering, les relations presse, le shooting photo et la vidéo. Un seul interlocuteur, de l’idée au jour J.'),
+  ('Créez-vous des logos et des identités visuelles ?','Oui. Tout commence par là : création de logo, charte graphique, papeterie, supports de communication et visuels pour les réseaux sociaux. Cette identité est ensuite déclinée sur le terrain et dans vos événements.'),
+  ('Proposez-vous un événementiel clé en main ?','Oui. Pour un lancement, une inauguration, un salon ou une cérémonie, Kafalis Group gère tout : conception graphique et branding, scénographie, impression, logistique (chapiteaux, pagodes, chaises, sonorisation, lumières, écrans LED), hôtesses, catering, relations presse, shooting photo et vidéo. Vous avez un seul interlocuteur, de l’idée au jour J.'),
   ('Kafalis Group intervient-il en dehors de Conakry ?','Oui. L’agence est basée à Conakry et intervient partout en Guinée, pour des activations de produits, des événements et la livraison de supports.'),
   ('Qu’est-ce qu’une activation terrain, ou marketing BTL ?','C’est une action menée directement auprès du public, hors des grands médias : démonstrations et essais de produits en points de vente, animations sur les marchés, distribution d’échantillons, stands de marque. Le client voit le produit, l’essaie, et l’achète plus volontiers.'),
   ('Organisez-vous des cérémonies officielles et des conférences pour les institutions ?','Oui. Kafalis Group prend en charge le lieu, la scénographie institutionnelle, le branding événementiel, le son, la lumière, les écrans, l’accueil et le protocole, la photo et la vidéo, et coordonne tous les prestataires jusqu’au bilan.'),
@@ -72,14 +74,20 @@ FAQS={
   ('Comment demander un devis ?','Par le formulaire de la page Contact, par e-mail à contact@kafalisgroup.com, ou par téléphone et WhatsApp au +224 628 81 29 03.'),
   ('Comment se prononce Kafalis ?','« Ka-fa-li » : le S final s’écrit mais ne se prononce pas. Le nom complet de l’agence est Kafalis Group.'),
  ],
+ 'branding':[
+  ('Pourquoi commencer par l’identité visuelle ?','Parce que tout en découle : vos supports imprimés, vos stands, vos réseaux sociaux et vos événements reprennent le même logo, les mêmes couleurs et le même ton. Une identité claire fait reconnaître votre marque partout.'),
+  ('Que recevez-vous à la fin ?','Les fichiers de votre logo dans toutes ses versions (couleur, noir, blanc, icône pour les réseaux), en formats pour l’impression et pour le web, et une charte qui explique comment les utiliser.'),
+  ('Pouvez-vous moderniser un logo existant ?','Oui. Nous partons de ce qui fait déjà reconnaître votre marque et nous le rendons plus lisible et plus cohérent sur tous vos supports.'),
+ ],
  'activation':[
   ('Où se déroulent vos activations ?','En points de vente, supermarchés, boutiques, sur les marchés et dans les lieux publics autorisés, à Conakry et dans les autres villes de Guinée. Les autorisations sont obtenues avant le début de l’action.'),
   ('Pour quels produits ?','Pour tout type de produits et de services : grande consommation, hygiène et beauté, téléphonie, services, produits nouveaux ou déjà installés qui veulent regagner de la visibilité.'),
   ('Que recevez-vous à la fin d’une activation ?','Un rapport final avec les photos, les quantités distribuées, les points de vente couverts et les réactions des clients.'),
  ],
  'evenementiel':[
-  ('Quels événements organisez-vous ?','Lancements de produits, conférences, ateliers, cérémonies officielles, journées portes ouvertes et événements d’entreprise, à Conakry et en Guinée.'),
-  ('Pouvez-vous gérer tout l’événement ?','Oui. Une seule personne coordonne le lieu, la scénographie, le branding, la technique, l’accueil, le protocole et les prestataires, de la préparation jusqu’au bilan.'),
+  ('Quels événements organisez-vous ?','Lancements de produits, inaugurations, salons, conférences, ateliers, cérémonies officielles, journées portes ouvertes et événements d’entreprise, à Conakry et en Guinée.'),
+  ('Que comprend votre événementiel clé en main ?','Tout ce dont l’événement a besoin : conception graphique et branding, scénographie, impression, logistique (chapiteaux, pagodes, chaises, sonorisation, lumières, écrans LED), hôtesses, catering, relations presse, shooting photo et vidéo. Une seule personne coordonne l’ensemble, de l’idée au jour J.'),
+  ('Fournissez-vous les chapiteaux, les chaises et les écrans LED ?','Oui. Chapiteaux, pagodes, chaises, tables, sonorisation, lumières et écrans LED sont fournis, installés et démontés par nos équipes et nos partenaires.'),
   ('Combien de temps à l’avance faut-il vous contacter ?','Le plus tôt possible : quelques semaines permettent de réserver le lieu et les prestataires et de produire les supports dans de bonnes conditions. Pour une demande urgente, écrivez-nous, nous vous dirons franchement ce qui est faisable.'),
  ],
  'impression':[
@@ -138,12 +146,14 @@ body=imgs(body,False)
 
 # 2) Vrai site : une page par rubrique
 PAGES={
- 'accueil':     ('/', 'Kafalis Group | Agence événementiel et activation de marque à Conakry, Guinée',
-                 'Agence de communication de proximité à Conakry : activation terrain (marketing BTL), événementiel institutionnel, scénographie institutionnelle, branding événementiel, audiovisuel et impression, partout en Guinée.'),
+ 'accueil':     ('/', 'Kafalis Group | Branding, activation de marques et événementiel clé en main à Conakry',
+                 'Agence de communication à Conakry : identité visuelle et branding, activation de marques sur le terrain et événementiel clé en main (scénographie, impression, logistique, hôtesses, catering, photo et vidéo).'),
+ 'branding':    ('/identite-visuelle-branding/', 'Identité visuelle et branding à Conakry : logo, charte graphique | Kafalis Group',
+                 'Création de logo, charte graphique, papeterie, supports de communication, visuels pour les réseaux sociaux et branding événementiel à Conakry et en Guinée.'),
  'activation':  ('/activation-terrain/', 'Activation terrain et animation commerciale à Conakry | Kafalis Group',
                  'Démonstrations produit, essais, animations en points de vente et sur les marchés, animateurs et stands de marque : vos campagnes BTL en Guinée, avec rapport terrain.'),
- 'evenementiel':('/evenementiel/', 'Organisation d’événements à Conakry, Guinée | Kafalis Group',
-                 'Lancements de produits, conférences, cérémonies officielles et événements d’entreprise à Conakry : lieu, scénographie, branding, son, écrans, accueil et protocole pris en main.'),
+ 'evenementiel':('/evenementiel/', 'Événementiel clé en main à Conakry : lancements, salons, cérémonies | Kafalis Group',
+                 'Événementiel clé en main à Conakry : branding, scénographie, impression, chapiteaux, pagodes, sonorisation, écrans LED, hôtesses, catering, relations presse, photo et vidéo.'),
  'impression':  ('/impression/', 'Impression de supports publicitaires à Conakry | Kafalis Group',
                  'Flyers, affiches, brochures, bâches, kakemonos, banderoles, signalétique et goodies personnalisés à Conakry. Conseil, bon à tirer, contrôle qualité et livraison.'),
  'scenographie':('/scenographie-institutionnelle/', 'Scénographie institutionnelle et branding événementiel à Conakry | Kafalis Group',
@@ -171,17 +181,17 @@ def links(html):
     html=re.sub(r'href="/contact/" data-need="([^"]+)"', lambda m: 'href="/contact/?besoin='+m.group(1).replace(' ','+')+'"', html)
     return html
 
-SERVICE_PATHS={'activation':'/activation-terrain/','evenementiel':'/evenementiel/','impression':'/impression/','scenographie':'/scenographie-institutionnelle/','audiovisuel':'/audiovisuel/'}
+SERVICE_PATHS={'branding':'/identite-visuelle-branding/','activation':'/activation-terrain/','evenementiel':'/evenementiel/','impression':'/impression/','scenographie':'/scenographie-institutionnelle/','audiovisuel':'/audiovisuel/'}
 org={"@type":["Organization","ProfessionalService"],"@id":SITE+"/#org","name":"Kafalis Group","alternateName":["Kafalis","Kafalis Group Guinée"],
      "url":SITE+"/","logo":SITE+"/apple-touch-icon.png","image":SITE+"/og-image.png",
      "slogan":"Donner vie aux idées. Créer l’impact.","foundingDate":"2026","foundingLocation":{"@type":"Place","name":"Conakry, Guinée"},
      "email":"contact@kafalisgroup.com","telephone":"+224628812903",
-     "description":"Kafalis Group est une agence guinéenne de communication de proximité basée à Conakry : activation terrain et marketing BTL, événementiel institutionnel, scénographie institutionnelle, branding événementiel, audiovisuel et impression de supports, partout en Guinée.",
+     "description":"Kafalis Group est une agence de communication basée à Conakry. Identité visuelle et branding : création de logo, charte graphique et supports de communication. Activation de marques : nous faisons connaître vos produits sur le terrain, avec des animations en points de vente, des démonstrations et des dégustations, et une présence dans les marchés et les quartiers. Événementiel clé en main : pour vos lancements, inaugurations, salons et cérémonies, nous gérons tout, de la conception graphique et du branding à la scénographie, l’impression, la logistique (chapiteaux, pagodes, chaises, sonorisation, lumières, écrans LED), les hôtesses, le catering, les relations presse, le shooting photo et la vidéo. Un seul interlocuteur, de l’idée au jour J.",
      "address":{"@type":"PostalAddress","addressLocality":"Conakry","addressCountry":"GN"},
      "areaServed":[{"@type":"City","name":"Conakry"},{"@type":"Country","name":"Guinée"}],
      "contactPoint":{"@type":"ContactPoint","contactType":"customer service","telephone":"+224628812903","email":"contact@kafalisgroup.com","availableLanguage":["fr"],"areaServed":"GN"},
      "sameAs":["https://www.facebook.com/1420392747823939"],
-     "knowsAbout":["Activation de marque","Activation terrain","Marketing BTL","Animation commerciale","Démonstration de produits","Événementiel institutionnel","Organisation d’événements","Scénographie institutionnelle","Branding événementiel","Audiovisuel","Photographie de produits","Sonorisation et éclairage","Impression publicitaire","Signalétique"],
+     "knowsAbout":["Identité visuelle","Création de logo","Charte graphique","Branding","Activation de marque","Activation terrain","Marketing BTL","Animation commerciale","Démonstration de produits","Événementiel institutionnel","Organisation d’événements","Scénographie institutionnelle","Branding événementiel","Audiovisuel","Photographie de produits","Sonorisation et éclairage","Impression publicitaire","Signalétique","Événementiel clé en main","Conception graphique","Location de chapiteaux et pagodes","Écrans LED","Hôtesses d’accueil","Catering","Relations presse","Vidéo d’événement"],
      "hasOfferCatalog":{"@type":"OfferCatalog","name":"Métiers de Kafalis Group","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":n,"url":SITE+SERVICE_PATHS[k]}} for k,n in names.items()]}}
 def jsonld(k):
     path,title,desc=PAGES[k]
@@ -264,7 +274,7 @@ other=''.join(f'- [{plain(PAGES[k][1]).split(" | ")[0]}]({SITE}{PAGES[k][0]}) : 
 faq_md=''.join(f'### {q}\n\n{a}\n\n' for q,a in FAQS['accueil'])
 llms=f'''# Kafalis Group
 
-> Kafalis Group est une agence guinéenne de communication de proximité, basée à Conakry (Guinée). Elle réunit l’activation terrain (marketing BTL, activation de marque, démonstrations de produits en points de vente), l’événementiel institutionnel, la scénographie institutionnelle, le branding événementiel, l’audiovisuel (photo, vidéo, son, lumière, écrans) et l’impression de supports publicitaires, avec un seul interlocuteur par projet. Elle intervient à Conakry et partout en Guinée.
+> Kafalis Group est une agence de communication basée à Conakry. Identité visuelle et branding : création de logo, charte graphique et supports de communication. Activation de marques : nous faisons connaître vos produits sur le terrain, avec des animations en points de vente, des démonstrations et des dégustations, et une présence dans les marchés et les quartiers. Événementiel clé en main : pour vos lancements, inaugurations, salons et cérémonies, nous gérons tout, de la conception graphique et du branding à la scénographie, l’impression, la logistique (chapiteaux, pagodes, chaises, sonorisation, lumières, écrans LED), les hôtesses, le catering, les relations presse, le shooting photo et la vidéo. Un seul interlocuteur, de l’idée au jour J. Elle intervient à Conakry et partout en Guinée.
 
 - Nom : Kafalis Group (avec un S ; se prononce « Ka-fa-li »)
 - Ville : Conakry, Guinée
